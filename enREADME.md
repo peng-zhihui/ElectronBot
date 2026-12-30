@@ -67,7 +67,8 @@ In the Hardware folder are the schematic diagrams and PCB files of all circuits 
 
 There are a total of the following boards:
 
-* **ElectronBot**: The main control board of the head, including the main control MCUSTM32F405RGT6, the circular screen GC9A01, the USB-HS PHY chip USB3300, and the SD card. View the head board’s [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fpeng-zhihui%2FElectronBot%2Ftree%2Fmain%2F1.Hardware%2FElectronBot&view=schematic) and [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fpeng-zhihui%2FElectronBot%2Ftree%2Fmain%2F1.Hardware%2FElectronBot&view=pcb) in your browser with ECAD Forge.
+* **ElectronBot**: The main control board of the head, including the main control MCUSTM32F405RGT6, the circular screen GC9A01, the USB-HS PHY chip USB3300, and the SD card.
+  ECAD Forge · [Schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fpeng-zhihui%2FElectronBot%2Ftree%2Fmain%2F1.Hardware%2FElectronBot&view=schematic) · [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fpeng-zhihui%2FElectronBot%2Ftree%2Fmain%2F1.Hardware%2FElectronBot&view=pcb)
 * **SensorBoard**: The sensor board in the stomach, including a gesture sensor, a USB-HUB chip, 5 I2C servo interfaces, an MPU6050 accelerometer & gyroscope, etc. (the USB camera is also connected to this board) .
 
 * **BaseConnector**: The USB Type-C socket on the base is connected to the SensorBoard through an 8-Pin FFC cable. Because the robot body needs to be rotated, a flexible cable is used.

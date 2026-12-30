@@ -65,7 +65,8 @@ Hardware文件夹内是ElectronBot里面用到的所有电路的原理图和PCB�
 
 一共有如下几块板子：
 
-* **ElectronBot**：头部的主控板，包含主控MCUSTM32F405RGT6，圆形屏幕GC9A01，USB-HS的PHY芯片USB3300，以及SD卡。可用 ECAD Forge 在浏览器中查看主控板的[原理图](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fpeng-zhihui%2FElectronBot%2Ftree%2Fmain%2F1.Hardware%2FElectronBot&view=schematic)和 [PCB 布局](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fpeng-zhihui%2FElectronBot%2Ftree%2Fmain%2F1.Hardware%2FElectronBot&view=pcb)。
+* **ElectronBot**：头部的主控板，包含主控MCUSTM32F405RGT6，圆形屏幕GC9A01，USB-HS的PHY芯片USB3300，以及SD卡。
+  ECAD Forge · [原理图](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fpeng-zhihui%2FElectronBot%2Ftree%2Fmain%2F1.Hardware%2FElectronBot&view=schematic) · [PCB 布局](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fpeng-zhihui%2FElectronBot%2Ftree%2Fmain%2F1.Hardware%2FElectronBot&view=pcb)
 * **SensorBoard**：肚子里的传感器板子，包含一个手势传感器，一个USB-HUB芯片，5个I2C舵机的接口，一个MPU6050加速度计&陀螺仪等（USB摄像头也是连接到这个板子的）。
 
 * **BaseConnector**：底座上的USB Type-C插座，通过8-Pin的FFC排线和SensorBoard连接，因为机器人本体需要旋转所以使用了柔性排线。
